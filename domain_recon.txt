@@ -1,0 +1,3 @@
+Active Directory Report
+-----------------------
+Policy: Lockout=Never, MinLength=7
